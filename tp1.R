@@ -10,7 +10,6 @@
 # On suppose ici que les 7 premières colonnes sont les variables quantitatives 
 # (FRCAR, INCAR, INSYS, PRDIA, PAPUL, PVENT, REPUL) et la 8ème colonne est la 
 # variable qualitative de classe (nommée ici "PRONO" : 1 = Décès, 2 = Survie).
-print("hello")
 INFARCTUS <- read.table("infarctus.txt", header = TRUE, sep = "\t", dec = ".")
 
 # Vérification de la structure et des premières lignes du jeu de données
@@ -162,6 +161,5 @@ print(matrice_confusion)
 
 # Visualisation de la séparation des deux classes sur l'axe discriminant LD1
 plot(modele_lda)
-```[cite: 1]
 
-*Note : Si la colonne de la variable cible dans votre fichier de données porte un autre nom que `PRONO` (par exemple `CLASSE`, `DECES` ou `Y`), remplacez simplement `PRONO` par le nom exact de cette colonne dans le script.*
+  
